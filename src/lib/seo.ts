@@ -102,7 +102,7 @@ export const FAQ_ITEMS = [
   {
     question: "Vad kostar biltvätt i Erikslund hos Glansig Bilvård?",
     answer:
-      "Handtvätt utvändigt och invändigt startar från 300 kr. Komplett in- och utvändig tvätt från 499 kr. Se hela prislistan under Tjänster & priser för bilrekond, lackskydd, polering och tilläggstjänster.",
+      "Handtvätt utvändigt och invändigt startar från 370 kr. Komplett in- och utvändig tvätt från 590 kr. Se hela prislistan under Tjänster & priser för bilrekond, lackskydd, polering och tilläggstjänster.",
   },
   {
     question: "Vad ingår i bilrekond?",
