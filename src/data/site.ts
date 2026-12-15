@@ -45,8 +45,8 @@ export const SERVICES: Service[] = [
   {
     id: 1,
     name: "Handtvätt utvändigt",
-    price: "fr 300 kr",
-    priceLarge: "7-sits/SUV/Jeep fr 400 kr",
+    price: "fr 370 kr",
+    priceLarge: "7-sits/SUV/Jeep fr 470 kr",
     description:
       "Mikroavfettning, schamponering, spolning av hjulhus, fälgrengöring och torkning.",
     category: "tvatt",
@@ -54,8 +54,8 @@ export const SERVICES: Service[] = [
   {
     id: 2,
     name: "Handtvätt invändigt",
-    price: "fr 300 kr",
-    priceLarge: "7-sits/SUV/Jeep fr 400 kr",
+    price: "fr 370 kr",
+    priceLarge: "7-sits/SUV/Jeep fr 470 kr",
     description:
       "Dammsugning av kupé och bagageutrymme, rengöring och torkning av paneler, dörrkarmar och dörrfack. Fönsterputsning invändigt. Dörrmattor tvättas/dammsugs.",
     category: "tvatt",
@@ -63,8 +63,8 @@ export const SERVICES: Service[] = [
   {
     id: 3,
     name: "In & utvändig tvätt",
-    price: "fr 499 kr",
-    priceLarge: "7-sits/SUV/Jeep fr 599 kr",
+    price: "fr 590 kr",
+    priceLarge: "7-sits/SUV/Jeep fr 690 kr",
     description: "Kombination av nummer 1 och 2.",
     duration: "ca 70 min",
     category: "tvatt",
@@ -72,8 +72,8 @@ export const SERVICES: Service[] = [
   {
     id: 4,
     name: "Supertvätt",
-    price: "fr 699 kr",
-    priceLarge: "7-sits/SUV/Jeep fr 799 kr",
+    price: "fr 790 kr",
+    priceLarge: "7-sits/SUV/Jeep fr 890 kr",
     description:
       "När bilen är smutsigare och en vanlig in- och utvändig tvätt inte räcker till.",
     category: "tvatt",
@@ -81,8 +81,8 @@ export const SERVICES: Service[] = [
   {
     id: 5,
     name: "Utvändig tvätt med asfaltrengöring",
-    price: "fr 450 kr",
-    priceLarge: "7-sits/SUV/Jeep fr 600 kr",
+    price: "fr 570 kr",
+    priceLarge: "7-sits/SUV/Jeep fr 700 kr",
     description:
       "Då bilen inte tvättats på länge eller du åker mycket med den. Syns som svarta prickar/fläckar eller att bilen känns som sandpapper.",
     category: "tvatt",
@@ -90,8 +90,8 @@ export const SERVICES: Service[] = [
   {
     id: 6,
     name: "In & utvändig tvätt + Asfaltsborttagning",
-    price: "fr 790 kr",
-    priceLarge: "7-sits/SUV/Jeep fr 890 kr",
+    price: "fr 890 kr",
+    priceLarge: "7-sits/SUV/Jeep fr 990 kr",
     description: "Nummer 3 plus kallavfettning som löser asfalt och annat.",
     duration: "ca 80 min",
     category: "tvatt",
@@ -99,15 +99,15 @@ export const SERVICES: Service[] = [
   {
     id: 7,
     name: "Hundhårsborttagning",
-    price: "fr 490 kr",
+    price: "fr 690 kr",
     description: "Effektiv borttagning av hundhår från interiören.",
     category: "special",
   },
   {
     id: 8,
     name: "Vaxning",
-    price: "fr 1490 kr",
-    priceLarge: "7-sits/SUV/Jeep fr 1690 kr",
+    price: "fr 1690 kr",
+    priceLarge: "7-sits/SUV/Jeep 1890 kr",
     description: "Utvändig tvätt med asfaltborttagning och vaxning.",
     duration: "ca 3 tim",
     category: "rekond",
@@ -124,7 +124,7 @@ export const SERVICES: Service[] = [
   {
     id: 10,
     name: "Invändig Rekond",
-    price: "fr 2490 kr",
+    price: "fr 2690 kr",
     description:
       "En grundligare rengöring där nummer 2 följs av att säten behandlas och fläckar tas bort för hand från golv till tak. Säten torkas skonsamt upp i våra hallar med fläktar.",
     duration: "6 tim – 1 dag",
@@ -133,7 +133,7 @@ export const SERVICES: Service[] = [
   {
     id: 11,
     name: "Helrekond",
-    price: "fr 3990 kr",
+    price: "fr 4990 kr",
     description: "Nummer 8 och 9 tillsammans plus motortvätt.",
     duration: "1 dag",
     category: "rekond",
@@ -149,14 +149,14 @@ export const SERVICES: Service[] = [
   {
     id: 13,
     name: "Klädseltvätt/Sätestvätt",
-    price: "fr 1490 kr",
+    price: "fr 1590 kr",
     description: "Professionell tvätt av klädsel och säten.",
     category: "rekond",
   },
   {
     id: 14,
     name: "Skinnklädsel",
-    price: "fr 950 kr",
+    price: "fr 1250 kr",
     description:
       "Skinn tvättas och behandlas med speciellt anpassat medel för maximal vård och hållbarhet.",
     category: "rekond",
@@ -164,7 +164,7 @@ export const SERVICES: Service[] = [
   {
     id: 15,
     name: "Motortvätt",
-    price: "fr 490 kr",
+    price: "fr 690 kr",
     description:
       "Rengöring av motorutrymmet. OBS! Vi tar inget ansvar för motortvätt.",
     category: "special",
@@ -172,7 +172,7 @@ export const SERVICES: Service[] = [
   {
     id: 16,
     name: "Strålkastarrenovering",
-    price: "fr 500 kr/st",
+    price: "fr 690 kr/st",
     description: "Se klarare och bli så mycket snyggare – återställer gulnade och matta strålkastare.",
     category: "special",
   },
@@ -194,35 +194,35 @@ export const SERVICES: Service[] = [
   {
     id: 19,
     name: "Montering och balansering av aluminiumfälgar",
-    price: "fr 900 kr",
+    price: "fr 1100 kr",
     description: "Professionell montering och balansering.",
     category: "dack",
   },
   {
     id: 20,
     name: "Montering och balansering av plåtfälg",
-    price: "fr 790 kr",
+    price: "fr 990 kr",
     description: "Professionell montering och balansering.",
     category: "dack",
   },
   {
     id: 21,
     name: "Skåpbil (mindre) In- och utvändig tvätt",
-    price: "fr 790 kr",
+    price: "fr 890 kr",
     description: "Komplett tvätt för mindre skåpbilar.",
     category: "fordon",
   },
   {
     id: 22,
     name: "Minibuss & större Skåpbil In- och utvändig tvätt",
-    price: "fr 1250 kr",
+    price: "fr 1450 kr",
     description: "Komplett tvätt för minibussar och större skåpbilar.",
     category: "fordon",
   },
   {
     id: 23,
     name: "Lätt lastbilstvätt Utvändig tvätt",
-    price: "fr 1290 kr",
+    price: "fr 1490 kr",
     description: "Utvändig tvätt för lätta lastbilar.",
     category: "fordon",
   },
@@ -264,7 +264,7 @@ export const SERVICES: Service[] = [
   {
     id: 29,
     name: "Glansig Special",
-    price: "fr 14900 kr",
+    price: "fr 16900 kr",
     description:
       "Keramiskt lackskydd kombinerat med grundlig invändig rekond och utvändig tvätt.",
     category: "rekond",
